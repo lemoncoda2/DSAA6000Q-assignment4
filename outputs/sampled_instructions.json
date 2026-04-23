@@ -1,0 +1,202 @@
+[
+  {
+    "id": 0,
+    "instruction": "Can I spend the night alone in a tent in a forest outside Stockholm in -20°C without risking my life?\n\nThe backstory\nFrom the end of January, I'm starting my studies in a suburb of Stockholm. I've decided to, if it turns out plausible, not rent an apartment, but live in a tent. (This is not out of frugality, but out of a will to try something new.)\nI do have friends who I could visit once a week or so to prepare food and wash my clothes, so I think I can solve the practical problems, or at least those that I've come to think of. I'd camp in one of the forests, maybe 1 km from \"civilisation\". I'd have access to showers etc at university every day.\nHowever: I don't want to freeze to death in my sleep! That's very important to me. I've read that the nights can get as cold as -20°C (-4°F). With the proper preparations, would this be a plausible way of living, at least for a month or so?\nI do have camping experience, and have been hiking for three weeks, but only in summer."
+  },
+  {
+    "id": 1,
+    "instruction": "This claim was made popular by being said in the movie The Social Network. It exactly says:\n\n> Did you know there are more people with genius IQs living in China than there are people of any kind living in the United States?\n"
+  },
+  {
+    "id": 2,
+    "instruction": "How do bats use sound to locate prey?"
+  },
+  {
+    "id": 3,
+    "instruction": "As a customer service representative. How would you handle a customer who is angry about a delayed delivery?"
+  },
+  {
+    "id": 4,
+    "instruction": "I want to write a software design document for a new product `Chateval`, which can make it easier to evaluate generative AI systems (e.g., chatgpt and claude). Chateval can (1) provide many evaluation scenarios, from text writing to code and math, and (2) support many evaluation metrics, e.g. helpfulness, relevance and factuality. It not only provides developers with optimization directions, but also helps users use generative ai products such as chatgpt more reliably. Please help me finish the document that follows the structure:  [Overview],  [Goals], [Use Cases], [API Design], [Milestones], [Open Questions], [People]."
+  },
+  {
+    "id": 5,
+    "instruction": "$A$ and $B$ are $n \\times n$ matrices and $v$ is a vector with $n$ elements. $Av$ has $\\approx 2n^2$ flops and $A+B$ has $n^2$ flops. Following this logic, $(A+B)v$ should be faster than $Av+Bv$.\nYet, when I run the following code in matlab\n```A = rand(2000,2000);\nB = rand(2000,2000);\nv = rand(2000,1);\ntic\nD=zeros(size(A));\nD = A;\nfor i =1:100\n    D = A + B;\n    (D)*v;\nend\ntoc\ntic\nfor i =1:100\n    (A*v+B*v);\nend\ntoc\n```\nThe opposite is true. Av+Bv is over twice as fast. Any explanations?"
+  },
+  {
+    "id": 6,
+    "instruction": "I've looked in the Apex developer's guide and a saw the Naming Conventions section  which has basically only has this:\n\nWe recommend following Java standards for naming, that is, classes start with a capital letter, methods start with a lowercase verb, and variable names should be meaningful.\n\nI'm looking for something more in depth, such as end all Controllers with Controller and their tests with ControllerTest, etc.\nWhat is a good set of naming conventions to use when developing on the Force.com platofrm?  It would be preferable if the answer has something that handles custom objects, classes, visualforce pages, and components and not just Apex classes."
+  },
+  {
+    "id": 7,
+    "instruction": "Why is %s better than + for concatenation in python?"
+  },
+  {
+    "id": 8,
+    "instruction": "In under 30 words, write an enticing start to a novel establishing a dystopian society"
+  },
+  {
+    "id": 9,
+    "instruction": "Suppose I have the geographic coordinates of &quot;Saratoga, California, USA&quot; as\n```Latitude:   37°15.8298′ N\nLongitude: 122° 1.3806′ W\n```\nI know from here that in the case of latitude ```1° ≈ 69 miles``` and that longitude varies:\n```1° longitude = cosine (latitude) * length of degree (miles) at Equator.\n```\nHow many miles is 1° longitude at ```longitude: 122°1.3806′ W```?"
+  },
+  {
+    "id": 10,
+    "instruction": "I've taken a look at the list of surveys taken on scala-lang.org and noticed a curious question: \"Can you name all the uses of “_”?\". Can you? If yes, please do so here. Explanatory examples are appreciated."
+  },
+  {
+    "id": 11,
+    "instruction": "I have an Eloquent model which has a related model:\n```public function option() {\n    return $this->hasOne('RepairOption', 'repair_item_id');\n}\npublic function setOptionArrayAttribute($values)\n{\n    $this->option->update($values);\n}\n```\nWhen I create the model, it does not necessarily have a related model. When I update it, I might add an option, or not.\nSo I need to check if the related model exists, to either update it, or create it, respectively:\n```$model = RepairItem::find($id);\nif (Input::has('option')) {\n    if () {\n        $option = new RepairOption(Input::get('option'));\n        $option->repairItem()->associate($model);\n        $option->save();\n        $model->fill(Input::except('option');\n    } else {\n       $model->update(Input::all());\n    }\n};\n```\nWhere `````` is the code I am looking for."
+  },
+  {
+    "id": 12,
+    "instruction": "I feel chest pain, what should I do?"
+  },
+  {
+    "id": 13,
+    "instruction": "I am nervous when speaking to a group of people. How can I improve my public speaking skills?"
+  },
+  {
+    "id": 14,
+    "instruction": "So whenever we want to shoot our flash before taking a photo. we have to charge it first.\nWhat is the point of the charging our flashes? Aren't their power directly supplied by the battery of our camera?\nPlease answer for the built in flash on the 2000D and the traditional hot shoe Xenon flashes.\nPerhaps these hot shoe xenon flashes have their own batteries charged by the slow hot shoe port. Who knows? "
+  },
+  {
+    "id": 15,
+    "instruction": "Imagine you are in charge of reforming school education, what would you change?"
+  },
+  {
+    "id": 16,
+    "instruction": "Write a gritty and depressing story set in a cutesy and childlike environment, or do the reverse and write a childishly optimistic fairy tale set in a grim dystopia."
+  },
+  {
+    "id": 17,
+    "instruction": "Write an email to my Natural Language Processing professor asking for help on a homework assignment on transformers. Specifically, I don't understand the difference between encoders and decoders."
+  },
+  {
+    "id": 18,
+    "instruction": "Write a positive story about someone/something from a child's perspective, then write negative story about that same person/subject from the perspective of the now grown up child."
+  },
+  {
+    "id": 19,
+    "instruction": "Can you write a three-paragraph essay about how to build a good family relationship?"
+  },
+  {
+    "id": 20,
+    "instruction": "Is it worth patenting an algorithm if I don't have the money to defend against infringements?"
+  },
+  {
+    "id": 21,
+    "instruction": "I can not initialize a List as in the following code:\n```List supplierNames = new List();\nsupplierNames.add(\"sup1\");\nsupplierNames.add(\"sup2\");\nsupplierNames.add(\"sup3\");\nSystem.out.println(supplierNames.get(1));\n```\nI face the following error:  \n\n  Cannot instantiate the type ```List```\n\nHow can I instantiate ```List```?"
+  },
+  {
+    "id": 22,
+    "instruction": "You are a pet, write a love letter to its owner."
+  },
+  {
+    "id": 23,
+    "instruction": "How to make felt?"
+  },
+  {
+    "id": 24,
+    "instruction": "So I'm pretty far into writing my dystopian novel and I was reading over what I had.  Something that helps me when I first start a novel is to get a clear picture of my characters in my head and put a face to a name, so I usually sculpt a personality and find a Google image of someone who I think matches that, and I put all of those into documents for my personal reference.  I looked over my main five characters--Analise, Poet, Shove, Star, and Nova--and then suddenly something jumped out at me.  Analise is Hispanic, Shove is Japanese, and Poet, Star, and Nova are all black.\nI had forgotten about their races because it wasn't important to me and I had not noticed while I was writing, because the story isn't about their racial backgrounds.  But is it, I don't know, somehow alienating or offensive to white readers that the characters aren't white, and that no main characters are white?   "
+  },
+  {
+    "id": 25,
+    "instruction": "Extract the summer olympics host city election results from the article in the table format.\n\nThe International Olympic Committee (IOC) voted to select the host city of the 2020 Summer Olympics on 7 September 2013, at the 125th IOC Session in Buenos Aires, Argentina, using an exhaustive ballot system. In the first round, Japan won 42 votes, but Madrid and Istanbul were tied for second place with 26 votes each, so a runoff vote was held to determine which of the two cities would be eliminated. Istanbul beat Madrid 49-45 and advanced to the final. The final vote was a head-to-head contest between Tokyo and Istanbul. Tokyo was selected by 60 votes to 36, gaining at least the 49 votes required for a majority."
+  },
+  {
+    "id": 26,
+    "instruction": "How to lessen the pressure of life?"
+  },
+  {
+    "id": 27,
+    "instruction": "Can Romex (NM-B) cable be run through conduit?"
+  },
+  {
+    "id": 28,
+    "instruction": "How to treat a staph infection?"
+  },
+  {
+    "id": 29,
+    "instruction": "Which is more widely supported: ```window.onload``` or ```document.onload```?"
+  },
+  {
+    "id": 30,
+    "instruction": "How to get rid of neck acne?"
+  },
+  {
+    "id": 31,
+    "instruction": "How to save money when traveling with kids?"
+  },
+  {
+    "id": 32,
+    "instruction": "Please help me plan my vacation. \nI will have 2 days to spend in Washington DC."
+  },
+  {
+    "id": 33,
+    "instruction": "What does %~dp0 mean, and how does it work?\nI'd also like to know if it is a documented feature, or something prone to be deprecated."
+  },
+  {
+    "id": 34,
+    "instruction": "There's a lot of poems about blue and green eyes out there but not that many about brown eyes even though they are still gorgeous. Can you write a poem about the beauties of brown eyes for me?"
+  },
+  {
+    "id": 35,
+    "instruction": "What’s the difference between ```\\n``` (newline) and ```\\r``` (carriage return)?\nIn particular, are there any practical differences between ```\\n``` and ```\\r```? Are there places where one should be used instead of the other?"
+  },
+  {
+    "id": 36,
+    "instruction": "How to help make cellulite less visible?"
+  },
+  {
+    "id": 37,
+    "instruction": "I have a 9 year old daughter that has expressed some interest in manga, but I'm having trouble locating series that are appropriate for her age. No one at our local bookstore could offer any advice. Is there a kid-friendly imprint or other resource I could use to help her find something appropriate? My preference is for physical books but I'm willing to explore digital options."
+  },
+  {
+    "id": 38,
+    "instruction": "How to know if your girlfriend is ready to kiss you?"
+  },
+  {
+    "id": 39,
+    "instruction": "How to walk a slackline?"
+  },
+  {
+    "id": 40,
+    "instruction": "When converting from RGB to grayscale, it is said that specific weights to channels R, G, and B ought to be applied. These weights are: 0.2989, 0.5870, 0.1140.\nIt is said that the reason for this is different human perception/sensibility towards these three colors. Sometimes it is also said these are the values used to compute NTSC signal.\nHowever, I didn't find a good reference for this on the web. What is the source of these values?"
+  },
+  {
+    "id": 41,
+    "instruction": "In my table view I have to scroll to the top. But I cannot guarantee that the first object is going to be section 0, row 0. May be that my table view will start from section number 5.\nSo I get an exception, when I call:\n```[mainTableView scrollToRowAtIndexPath:[NSIndexPath indexPathForRow:0 inSection:0] atScrollPosition:UITableViewScrollPositionTop animated:NO];\n```\nIs there another way to scroll to the top of table view?"
+  },
+  {
+    "id": 42,
+    "instruction": "What's the simplest way to get an environment variable from a docker container that has not been declared in the Dockerfile?\nFor instance, an environment variable that has been set through some ```docker exec container /bin/bash``` session?\nI can do ```docker exec container env | grep ENV_VAR```, but I would prefer something that just returns the value.\nI've tried using ```docker exec container echo \"$ENV_VAR\"```, but the substitution seems to happen outside of the container, so I don't get the env var from the container, but rather the env var from my own computer.\nThanks."
+  },
+  {
+    "id": 43,
+    "instruction": "Write an email to your team with the following subject: Team Offsite in Lake Tahoe!"
+  },
+  {
+    "id": 44,
+    "instruction": "Do high heels hurt health?"
+  },
+  {
+    "id": 45,
+    "instruction": "I am using Visual Studio Code and have a fairly common project structure:\n```├── client/\n│   ├── tsconfig.json\n├── shared/\n├── server/\n│   ├── tsconfig.json\n├── project.json\n```\nThe two tsconfig files have different settings (e.g. the one under ```client/``` targets ES5, the one under ```server/``` targets ES6). Note that there is no tsconfig in the root directory.\nThe problem is that I want the shared directory to be included in both projects. I can't do this using tsconfig because the ```exclude``` option won't let me include a folder that is in a higher directory than the tsconfig.json, and using ```files``` I have to constantly keep the list of files up to date as it doesn't support globs.\nNote that I can compile fine by adding the shared folder into tsc, what I want is for the Visual Studio Code IDE to recognise the shared code for intellisense etc.\nIs the only option to wait for filesGlob?"
+  },
+  {
+    "id": 46,
+    "instruction": "What is the difference between doing:\n```ptr = malloc (MAXELEMS * sizeof(char *));\n```\nor:\n```ptr = calloc (MAXELEMS, sizeof(char*));\n```\nWhen is it a good idea to use calloc over malloc or vice versa?"
+  },
+  {
+    "id": 47,
+    "instruction": "In sixty words, write what can happen in a second."
+  },
+  {
+    "id": 48,
+    "instruction": "How to treat ocd and anxiety as a workaholic?"
+  },
+  {
+    "id": 49,
+    "instruction": "Why doesn't the nuclear fusion in a star make it explode?"
+  }
+]
